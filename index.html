@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CBTA 44 | Carreras Técnicas</title>
+<link rel="stylesheet" href="estilos.css">
+
+<script>
+function mostrar(id){
+let galeria=document.getElementById(id);
+
+if(galeria.style.display=="block"){
+galeria.style.display="none";
+}else{
+galeria.style.display="block";
+}
+}
+</script>
+
+</head>
+<body>
+
+<header>
+<h1>CBTA 44</h1>
+<p>Educación técnica para un mejor futuro</p>
+<a href="#carreras">Ver Carreras</a>
+</header>
+
+<nav>
+<a href="#carreras">Carreras</a>
+<a href="#info">Información</a>
+<a href="#contacto">Contacto</a>
+</nav>
+
+<section id="carreras">
+<h2 class="titulo">Nuestras Carreras Técnicas</h2>
+
+<div class="contenedor">
+
+<div class="tarjeta">
+<img src="imagen/agro01.jpeg">
+<div class="info">
+<h3>Técnico Agropecuario</h3>
+<p>Aprende agricultura, ganadería y producción moderna.</p>
+<button onclick="mostrar('g1')">Ver Imágenes</button>
+<div class="galeria" id="g1">
+<img src="imagen/agro2.jpeg">
+<img src="imagen/agro6.jpeg">
+<img src="imagen/agro4.jpeg">
+</div>
+</div>
+</div>
+
+<div class="tarjeta">
+<img src="imagen/tdc1.jpeg">
+<div class="info">
+<h3>Desarrollo Comunitario</h3>
+<p>Impulsa proyectos sociales y ayuda a la comunidad.</p>
+<button onclick="mostrar('g2')">Ver Imágenes</button>
+<div class="galeria" id="g2">
+<img src="imagen/tdc2.jpeg">
+<img src="imagen/tdc3.jpeg">
+<img src="imagen/tdc4.jpeg">
+</div>
+</div>
+</div>
+
+<div class="tarjeta">
+<img src="imagen/ofi2.jpeg">
+<div class="info">
+<h3>Técnico en Ofimática</h3>
+<p>Domina computación, oficina digital y tecnología.</p>
+<button onclick="mostrar('g3')">Ver Imágenes</button>
+<div class="galeria" id="g3">
+<img src="imagen/ofi3.jpeg">
+<img src="imagen/ofi5.jpeg">
+<img src="imagen/ofi4.jpeg">
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="info">
+<h2 class="titulo">Titulación Técnica</h2>
+
+<table>
+<tr>
+<th>Carrera</th>
+<th>Título</th>
+</tr>
+
+<tr>
+<td>Agropecuario</td>
+<td>Técnico Agropecuario</td>
+</tr>
+
+<tr>
+<td>Desarrollo Comunitario</td>
+<td>Técnico en Desarrollo Comunitario</td>
+</tr>
+
+<tr>
+<td>Ofimática</td>
+<td>Técnico en Ofimática</td>
+</tr>
+
+</table>
+<video width="500" height="360" controls>
+  <source src="cbta44.mp4" type="video/mp4>
+  </video>
+</section>
+
+<section id="contacto">
+<h2 class="titulo">Contacto</h2>
+
+<div class="contacto">
+<p>📘 Facebook: CBTA 44 Oficial</p>
+<p>📞 Teléfono: 9191060616</p>
+</div>
+</section>
+
+<footer>
+<p>CBTA 44 © 2026 | Educación Media Superior</p>
+<p>Tu futuro comienza aquí</p>
+</footer>
+
+</body>
+</html>
